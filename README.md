@@ -1,16 +1,23 @@
-## Hi there 👋
+## 👋 Hi, I’m Ilshat
 
-<!--
-**ilshat-fatkhullin/ilshat-fatkhullin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer | Backend · Distributed Systems · Blockchain · IoT**  
+Barcelona, Spain • [Email](mailto:ilshat.fatkhullin@gmail.com) • [LinkedIn](https://www.linkedin.com/in/ilshat-fatkhullin/)
 
-Here are some ideas to get you started:
+I build reliable, high-scale systems that real people depend on. Over 5+ years I’ve worked on products used by hundreds of millions of users — including Microsoft Teams and Amazon Ring — focusing on performance, resilience, and clean architecture.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠 Tech I work with
+
+- **Languages:** Rust, Go, C#, Python, Java  
+- **Cloud:** AWS (ECS, SQS, SNS, EC2, CDK, VPC, CloudWatch), Azure  
+- **Databases:** PostgreSQL, Redis, CosmosDB, DynamoDB  
+- **Platforms:** Docker, Kubernetes, Podman  
+- **Domains:** Backend services, distributed systems, blockchain infrastructure, IoT
+
+---
+
+### 📫 Let’s connect
+
+I’m especially interested in projects around **blockchain infrastructure, high-load backends, and open-source products**.  
+Feel free to reach out or check my repositories below.
